@@ -1,0 +1,5 @@
+pandas<3
+numpy
+catboost
+xgboost
+scikit-learn
